@@ -1,0 +1,22 @@
+{
+  "name": "blue-team-network",
+  "owner": {
+    "name": "Blue Team Network",
+    "github": "slyntoxenn"
+  },
+  "metadata": {
+    "description": "Blue Team Network Claude Code plugins — security-focused report generation and research tooling",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "blue-team-network-report-generation",
+      "source": "./plugins/blue-team-network-report-generation",
+      "description": "Multi-agent report generation system. Generates structured reports from project folders using Confluence, Figma, iterative grading, and independent blind review.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Blue Team Network"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "blue-team-network-report-generation",
+  "version": "1.0.0",
+  "description": "Multi-agent report generation system. Generates structured reports from project folders using Confluence, Figma, iterative grading, and independent blind review.",
+  "author": {
+    "name": "Blue Team Network"
+  }
+}
